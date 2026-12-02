@@ -1,4 +1,4 @@
-package com.example.lamquen_2415053122304
+package com.example.lamquen_24150531223046
 
 data class LuotNhan(
     val maLuot_2304: String,
